@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario a JSON</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h2>Formulario JSON</h2>
+
+    <form action="/api/formulario" method="POST">
+
+        <!-- NOMBRE -->
+        <label>Nombre:</label><br>
+        <input 
+            type="text" 
+            name="nombre"
+            required
+            minlength="3"
+            maxlength="50"
+            pattern="[A-Za-zÁÉÍÓÚáéíóúÑñ ]+"
+            title="Solo letras y espacios (mínimo 3 caracteres)"
+        >
+        <br><br>
+
+        <!-- EMAIL -->
+        <label>Email:</label><br>
+        <input 
+            type="email" 
+            name="email"
+            required
+            title="Ingresa un correo válido"
+        >
+        <br><br>
+
+        <!-- TELÉFONO -->
+        <label>Número de teléfono:</label><br>
+        <input 
+            type="tel"
+            name="telefono"
+            required
+            pattern="[0-9]{10}"
+            maxlength="10"
+            title="Debe contener exactamente 10 números"
+        >
+        <br><br>
+
+        <button type="submit">Guardar como JSON</button>
+    </form>
+
+</body>
+</html>
